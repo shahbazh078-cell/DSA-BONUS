@@ -21,3 +21,7 @@ Claude added this entry to the log and pushed the main branch so the baseline an
 ## Prompt 5 — PyTorch download is too slow
 Mentioned that pip was taking around 9 hours to download torch and asked what to do about it.
 Claude suggested the much smaller CPU-only torch build, then built and ran the C code without waiting; everything passed, but it spotted that the random number helper in inference.c breaks under -O3, so every test value is the same and the checks prove nothing.
+
+## Prompt 6 — Hunt for more bugs before fixing
+Asked Claude to keep looking for other bugs before touching any code.
+Claude ran every engine test, checked all CPU and GPU kernels against independent reference code (all the math is correct), and found real problems in the tests, the build, and crash handling, like unit tests that never report failure and multi-head attention crashing at realistic sizes.
