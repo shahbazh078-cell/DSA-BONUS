@@ -1,0 +1,11 @@
+# Context Log
+
+A short record of every prompt given to Claude while working on this project, two lines each.
+
+## Prompt 1 — Understand the codebase
+Shared the three tasks (run and understand the code, find the bug, fix the bug) and asked for a full walkthrough of the project first, since I'll be working on it in VS Code through WSL.
+Claude found the code-base3.0 folder in Downloads, copied it into the WSL dsa_bonus folder, read every file and explained that it's a small C + Vulkan transformer inference engine, and listed the packages still needed to build it.
+
+## Prompt 2 — Build it
+Said the dependencies were installed and asked Claude to go ahead and build the project.
+Claude checked the system first and found the Vulkan, BLIS, glslc and PyTorch packages still weren't there, so it asked for the install to be rerun and checked before building.
