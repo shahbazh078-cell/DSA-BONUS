@@ -41,3 +41,7 @@ Claude checked the setup, found no saved GitHub login on this machine, and walke
 ## Prompt 10 — Torch download timed out
 Pasted the pip error showing the 539 MB torch download timing out partway through on a slow connection.
 Claude pointed out it was still pulling the full GPU build, gave the smaller CPU-only install with resume enabled, and noted torch is optional since the bug fix is already verified without it.
+
+## Prompt 11 — How to log in to GitHub
+Asked how to actually sign in to GitHub from the WSL terminal so the push works.
+Claude gave step by step instructions for logging in with the GitHub CLI through the browser, plus the personal access token route as a backup.
