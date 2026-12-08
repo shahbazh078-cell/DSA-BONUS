@@ -13,3 +13,7 @@ Claude checked the system first and found the Vulkan, BLIS, glslc and PyTorch pa
 ## Prompt 3 — Connect the GitHub repo
 Gave the DSA-BONUS GitHub link and asked to hook it up so we can compare how the code changes over time.
 Claude set up git in the project, linked the GitHub repo as origin, and saved the untouched original code as a baseline commit so every later fix shows up as a clear diff.
+
+## Prompt 4 — Push to GitHub
+Gave the go-ahead to push the local commits up to the DSA-BONUS repo.
+Claude added this entry to the log and pushed the main branch so the baseline and the context file are on GitHub.
