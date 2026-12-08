@@ -29,3 +29,7 @@ Claude ran every engine test, checked all CPU and GPU kernels against independen
 ## Prompt 7 — Pushing back on the bug count
 Said I don't think there are really five bugs.
 Claude agreed and re-sorted the list honestly: the random number generator in inference.c is the one true code bug, the unit tests not failing properly is a real but smaller test issue, and the rest are robustness or setup problems rather than bugs.
+
+## Prompt 8 — Fix the bug
+Told Claude to go ahead and fix the random number generator bug in inference.c.
+Claude switched the generator's state to an unsigned 32-bit type so the multiply wraps safely instead of overflowing, rebuilt, and confirmed the test data now actually varies and all 13 CPU vs GPU steps still pass.

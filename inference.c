@@ -62,12 +62,14 @@ typedef struct {
 /*  Helpers                                                                   */
 /* -------------------------------------------------------------------------- */
 
-static float det_rand(int* state) {
-    *state = (*state * 1103515245 + 12345) & 0x7fffffff;
-    return ((float)(*state % 1000) / 1000.0f) * 0.2f - 0.1f;
+// Unsigned state: unsigned overflow wraps (well defined), whereas signed int
+// overflow is undefined behaviour and lets -O3 collapse this into a constant.
+static float det_rand(uint32_t* state) {
+    *state = (*state * 1103515245u + 12345u) & 0x7fffffffu;
+    return ((float)(*state % 1000u) / 1000.0f) * 0.2f - 0.1f;
 }
 
-static void fill_deterministic(float* data, size_t count, int seed) {
+static void fill_deterministic(float* data, size_t count, uint32_t seed) {
     for (size_t i = 0; i < count; i++) {
         data[i] = det_rand(&seed);
     }
