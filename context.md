@@ -9,3 +9,7 @@ Claude found the code-base3.0 folder in Downloads, copied it into the WSL dsa_bo
 ## Prompt 2 — Build it
 Said the dependencies were installed and asked Claude to go ahead and build the project.
 Claude checked the system first and found the Vulkan, BLIS, glslc and PyTorch packages still weren't there, so it asked for the install to be rerun and checked before building.
+
+## Prompt 3 — Connect the GitHub repo
+Gave the DSA-BONUS GitHub link and asked to hook it up so we can compare how the code changes over time.
+Claude set up git in the project, linked the GitHub repo as origin, and saved the untouched original code as a baseline commit so every later fix shows up as a clear diff.
