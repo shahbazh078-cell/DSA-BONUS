@@ -17,3 +17,7 @@ Claude set up git in the project, linked the GitHub repo as origin, and saved th
 ## Prompt 4 — Push to GitHub
 Gave the go-ahead to push the local commits up to the DSA-BONUS repo.
 Claude added this entry to the log and pushed the main branch so the baseline and the context file are on GitHub.
+
+## Prompt 5 — PyTorch download is too slow
+Mentioned that pip was taking around 9 hours to download torch and asked what to do about it.
+Claude suggested the much smaller CPU-only torch build, then built and ran the C code without waiting; everything passed, but it spotted that the random number helper in inference.c breaks under -O3, so every test value is the same and the checks prove nothing.
