@@ -25,3 +25,7 @@ Claude suggested the much smaller CPU-only torch build, then built and ran the C
 ## Prompt 6 — Hunt for more bugs before fixing
 Asked Claude to keep looking for other bugs before touching any code.
 Claude ran every engine test, checked all CPU and GPU kernels against independent reference code (all the math is correct), and found real problems in the tests, the build, and crash handling, like unit tests that never report failure and multi-head attention crashing at realistic sizes.
+
+## Prompt 7 — Pushing back on the bug count
+Said I don't think there are really five bugs.
+Claude agreed and re-sorted the list honestly: the random number generator in inference.c is the one true code bug, the unit tests not failing properly is a real but smaller test issue, and the rest are robustness or setup problems rather than bugs.
