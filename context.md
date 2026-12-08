@@ -33,3 +33,7 @@ Claude agreed and re-sorted the list honestly: the random number generator in in
 ## Prompt 8 — Fix the bug
 Told Claude to go ahead and fix the random number generator bug in inference.c.
 Claude switched the generator's state to an unsigned 32-bit type so the multiply wraps safely instead of overflowing, rebuilt, and confirmed the test data now actually varies and all 13 CPU vs GPU steps still pass.
+
+## Prompt 9 — Push to GitHub failed
+Let Claude know that pushing the commits to GitHub didn't work.
+Claude checked the setup, found no saved GitHub login on this machine, and walked through signing in with the GitHub CLI or a personal access token so the push can go through.
