@@ -37,3 +37,7 @@ Claude switched the generator's state to an unsigned 32-bit type so the multiply
 ## Prompt 9 — Push to GitHub failed
 Let Claude know that pushing the commits to GitHub didn't work.
 Claude checked the setup, found no saved GitHub login on this machine, and walked through signing in with the GitHub CLI or a personal access token so the push can go through.
+
+## Prompt 10 — Torch download timed out
+Pasted the pip error showing the 539 MB torch download timing out partway through on a slow connection.
+Claude pointed out it was still pulling the full GPU build, gave the smaller CPU-only install with resume enabled, and noted torch is optional since the bug fix is already verified without it.
